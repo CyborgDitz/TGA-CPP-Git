@@ -3,10 +3,10 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\CommonUtilities\\Source\\Dump\\Vector.obj",
+            "primary-output": "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\CommonUtilities\\Source\\Dump\\Vector.obj",
             "outputs": [
-                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\CommonUtilities\\Source\\Dump\\Vector.h.obj.dt.module.json",
-                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\CommonUtilities\\Source\\Dump\\Vector.h.obj.dt.d.json"
+                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\CommonUtilities\\Source\\Dump\\Vector.h.obj.dt.module.json",
+                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\CommonUtilities\\Source\\Dump\\Vector.h.obj.dt.d.json"
             ],
             "requires": []
         }
