@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\Algebra\\#LA 3\\Uppgift 03 - Tester\\Intermediate\\x64-Debug\\Plane.obj",
+            "outputs": [
+                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\Algebra\\#LA 3\\Uppgift 03 - Tester\\Intermediate\\x64-Debug\\Plane.cpp.obj.dt.module.json",
+                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\Algebra\\#LA 3\\Uppgift 03 - Tester\\Intermediate\\x64-Debug\\Plane.cpp.obj.dt.d.json",
+                "C:\\Users\\Jester.ditz\\OneDrive - Academedia\\TGACPPI26\\TGA CPP Git\\Algebra\\#LA 3\\Uppgift 03 - Tester\\Intermediate\\x64-Debug\\Tester Uppgift 03 - Lines and Planes.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

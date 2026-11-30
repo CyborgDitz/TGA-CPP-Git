@@ -2,8 +2,8 @@
 #include "CppUnitTest.h"
 
 #include "../Shared/Utility.h"
-#include "../Student Code/Line.h"
-
+#include "StudentCode/Include/Line.h"
+#include "StudentCode/Include/Vector.h"
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 using Linef = CommonUtilities::Line<float>;
 using Lined = CommonUtilities::Line<double>;

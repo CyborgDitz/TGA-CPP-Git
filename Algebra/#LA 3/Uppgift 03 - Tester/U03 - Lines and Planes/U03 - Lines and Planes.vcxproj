@@ -196,16 +196,19 @@
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='A3 - Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='A1 - Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
@@ -241,16 +244,19 @@
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='A3 - Release|x64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='A1 - Release|x64'">
     <LinkIncremental>true</LinkIncremental>
     <OutDir>$(SolutionDir)Output\$(PlatformTarget)-$(Configuration)\</OutDir>
     <IntDir>$(SolutionDir)Intermediate\$(PlatformTarget)-$(Configuration)\</IntDir>
+    <LibraryPath>$(SolutionDir)\StudentCode\Lib\</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
@@ -446,6 +452,17 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="..\Shared\Utility.hpp" />
+    <ClInclude Include="..\Student Code\Include\FixedVector.h" />
+    <ClInclude Include="..\Student Code\Include\Input.h" />
+    <ClInclude Include="..\Student Code\Include\pch.h" />
+    <ClInclude Include="..\Student Code\Include\Timer.h" />
+    <ClInclude Include="..\Student Code\Include\UtilityFunctions.h" />
+    <ClInclude Include="..\Student Code\Include\Vector.h" />
+    <ClInclude Include="..\Student Code\Include\Vector2.h" />
+    <ClInclude Include="..\Student Code\Include\Vector3.h" />
+    <ClInclude Include="..\Student Code\Include\Vector4.h" />
+    <ClInclude Include="..\StudentCode\Include\Line.h" />
+    <ClInclude Include="..\StudentCode\Include\Plane.h" />
     <ClInclude Include="stdafx.h" />
     <ClInclude Include="targetver.h" />
   </ItemGroup>
