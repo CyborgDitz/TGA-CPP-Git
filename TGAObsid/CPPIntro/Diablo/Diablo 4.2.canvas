@@ -175,8 +175,6 @@
 		{"id":"057641390e94bc3d","type":"text","text":"If enemies are dead or player is dead \nreturn ","x":-2270,"y":3200,"width":250,"height":137,"color":"6"},
 		{"id":"dff80bf4c4091d72","type":"text","text":"Items","x":-2145,"y":3692,"width":250,"height":60,"color":"4"},
 		{"id":"1fb3bca144062f46","type":"text","text":"ROom requuip item","x":-2145,"y":3484,"width":250,"height":166,"color":"4"},
-		{"id":"480cf097a0ecef45","type":"file","file":"Diablo/Pasted image 20261009091820.png","x":-4780,"y":2924,"width":1354,"height":636},
-		{"id":"17991ae0f3a715b5","type":"text","text":"playgame\nprint main\nsetGameState\n\npopulate ROom\nStart RoomLoop\n\nSet Cheat State\n","x":-4320,"y":2600,"width":639,"height":291},
 		{"id":"6f9b626b19a96d81","type":"text","text":"#Combat ","x":-2449,"y":2958,"width":149,"height":66},
 		{"id":"1af2e648b66b62c7","type":"text","text":"Print Enum Choices","x":-2522,"y":3692,"width":238,"height":60,"color":"3"},
 		{"id":"416b7bbb1529dd03","type":"text","text":"auto added","x":-2508,"y":1759,"width":250,"height":60},
@@ -186,7 +184,9 @@
 		{"id":"45a49a365490ad4f","type":"text","text":"Adds temp buffs and or Debuffs ","x":-2133,"y":1837,"width":250,"height":60},
 		{"id":"e645c3725cd58bbd","type":"text","text":"Consumed by Turns/room/use","x":-2133,"y":1757,"width":250,"height":60},
 		{"id":"b2f0d723973a0df7","type":"text","text":"**SPELL Data from enum","x":-2133,"y":1677,"width":250,"height":62},
-		{"id":"f4f7e46e606dba52","type":"text","text":"Item Enum","x":-2508,"y":1494,"width":250,"height":60}
+		{"id":"f4f7e46e606dba52","type":"text","text":"Item Enum","x":-2508,"y":1494,"width":250,"height":60},
+		{"id":"480cf097a0ecef45","type":"file","file":"Diablo/Pasted image 20261009091820.png","x":-4780,"y":2924,"width":1354,"height":636},
+		{"id":"17991ae0f3a715b5","type":"text","text":"playgame\nprint main\nsetGameState\n\npopulate ROom\nStart RoomLoop\n\nSet Cheat State\n","x":-4320,"y":2600,"width":639,"height":291}
 	],
 	"edges":[
 		{"id":"396ecb5b79d8a8c8","fromNode":"af2d45d39c451424","fromSide":"bottom","toNode":"d0e3471658700961","toSide":"top"},

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"5bfc66627aa81d27","type":"text","text":"Init","x":-955,"y":-300,"width":250,"height":60},
+		{"id":"06eaebd6375c26d9","type":"text","text":"Exit","x":-955,"y":40,"width":250,"height":60},
+		{"id":"475bf92e74d09d57","type":"text","text":"Update()\n\nMove Obstacles","x":-1000,"y":-176,"width":341,"height":156},
+		{"id":"25f5027ab334bc03","type":"file","file":"SpriteObject.canvas","x":-1540,"y":-20,"width":400,"height":400},
+		{"id":"ef50b88d82c8b379","type":"text","text":"InputHandling\n\n\"W\" sets direction to up,\nelse direction is set to down.","x":-1465,"y":-176,"width":250,"height":120}
+	],
+	"edges":[
+		{"id":"32feb68ff2ff6be3","fromNode":"5bfc66627aa81d27","fromSide":"bottom","toNode":"475bf92e74d09d57","toSide":"top"},
+		{"id":"07c821993ccc98f7","fromNode":"475bf92e74d09d57","fromSide":"bottom","toNode":"06eaebd6375c26d9","toSide":"top"}
+	]
+}

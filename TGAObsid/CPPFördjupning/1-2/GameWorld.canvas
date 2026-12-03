@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"1fc6216f67f984bb","type":"text","text":"Update","x":-400,"y":-236,"width":341,"height":156},
+		{"id":"95e90f191aed7464","type":"text","text":"Init","x":-354,"y":-360,"width":250,"height":60},
+		{"id":"c8386a99f98cea9e","type":"text","text":"Exit","x":-354,"y":-20,"width":250,"height":60},
+		{"id":"7ba7c1c9e9ab88ea","type":"file","file":"ObstacleHandler.canvas","x":20,"y":-59,"width":140,"height":138},
+		{"id":"519a2c9a97f759da","type":"file","file":"Player.canvas","x":20,"y":-401,"width":140,"height":142}
+	],
+	"edges":[
+		{"id":"dff919798b162f73","fromNode":"1fc6216f67f984bb","fromSide":"bottom","toNode":"c8386a99f98cea9e","toSide":"top"},
+		{"id":"5a2a4b123bbe45a4","fromNode":"95e90f191aed7464","fromSide":"bottom","toNode":"1fc6216f67f984bb","toSide":"top"},
+		{"id":"5630f3d3cbfc17ec","fromNode":"95e90f191aed7464","fromSide":"right","toNode":"519a2c9a97f759da","toSide":"left"},
+		{"id":"6f37a19e7adf3f09","fromNode":"1fc6216f67f984bb","fromSide":"right","toNode":"519a2c9a97f759da","toSide":"left"},
+		{"id":"fbb04b406d2f5b9c","fromNode":"c8386a99f98cea9e","fromSide":"right","toNode":"519a2c9a97f759da","toSide":"left"},
+		{"id":"94d660ac90278868","fromNode":"95e90f191aed7464","fromSide":"right","toNode":"7ba7c1c9e9ab88ea","toSide":"left"},
+		{"id":"e3aeed43b728ccb8","fromNode":"1fc6216f67f984bb","fromSide":"right","toNode":"7ba7c1c9e9ab88ea","toSide":"left"},
+		{"id":"ac0d7335e1478b33","fromNode":"c8386a99f98cea9e","fromSide":"right","toNode":"7ba7c1c9e9ab88ea","toSide":"left"}
+	]
+}

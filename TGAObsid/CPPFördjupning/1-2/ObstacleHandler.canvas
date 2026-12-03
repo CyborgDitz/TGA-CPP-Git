@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"d92c31013c96bc8f","type":"text","text":"Init","x":-1094,"y":-140,"width":250,"height":60},
+		{"id":"cef9a69bb7d5cae3","type":"text","text":"Exit","x":-1094,"y":200,"width":250,"height":60},
+		{"id":"63b0efcca70fd1c4","x":-620,"y":-140,"width":250,"height":124,"type":"text","text":"Restart()\n\ndestroy all objects.\nreset values."},
+		{"id":"995334f030761a9d","type":"file","file":"SpriteObject.canvas","x":-1640,"y":-140,"width":400,"height":400},
+		{"id":"50bb3b54e10f8a13","type":"text","text":"Update()\n\nMove Obstacles","x":-1139,"y":-16,"width":341,"height":156},
+		{"id":"f97aec2910e811c6","x":-1640,"y":320,"width":250,"height":60,"type":"text","text":"Obstacle container (vector)"},
+		{"id":"da802f1897ed254a","type":"text","text":"BoundryObstacle container (vector)","x":-1640,"y":418,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"7c757ba2b0267454","fromNode":"50bb3b54e10f8a13","fromSide":"bottom","toNode":"cef9a69bb7d5cae3","toSide":"top"},
+		{"id":"ba7cea5e21bf6944","fromNode":"d92c31013c96bc8f","fromSide":"bottom","toNode":"50bb3b54e10f8a13","toSide":"top"},
+		{"id":"ce9f947e5f337710","fromNode":"d92c31013c96bc8f","fromSide":"right","toNode":"63b0efcca70fd1c4","toSide":"left"}
+	]
+}

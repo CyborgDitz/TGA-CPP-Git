@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"ac176372a8f4c7ff","x":-219,"y":-320,"width":250,"height":60,"type":"text","text":"Template/Factory Constructors"},
+		{"id":"004f0317716b3627","x":121,"y":-380,"width":153,"height":60,"type":"text","text":"PlayerTemplate"},
+		{"id":"a8fa55d4513d6a06","type":"text","text":"ObstacleTemplate","x":121,"y":-260,"width":180,"height":60},
+		{"id":"ff868aae01451f60","type":"text","text":"SpriteInstanceData\nSpriteSharedData","x":-219,"y":-200,"width":250,"height":60},
+		{"id":"f4c372abf88aad22","type":"text","text":"Direction\nSpeed","x":-219,"y":-120,"width":250,"height":80}
+	],
+	"edges":[
+		{"id":"8dfbbc1590b5c3f3","fromNode":"ac176372a8f4c7ff","fromSide":"right","toNode":"004f0317716b3627","toSide":"left"},
+		{"id":"e66ce0042512bb72","fromNode":"ac176372a8f4c7ff","fromSide":"right","toNode":"a8fa55d4513d6a06","toSide":"left"}
+	]
+}
