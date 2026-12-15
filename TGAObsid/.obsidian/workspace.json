@@ -197,15 +197,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "ObjectUpdate1.canvas",
+                "file": "Tenta Prep.canvas",
                 "viewState": {
-                  "x": 0.5,
-                  "y": 0,
-                  "zoom": -0.4554296880798011
+                  "x": -913.2767280250117,
+                  "y": -1831.5116928881644,
+                  "zoom": -1.102053890222035
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "ObjectUpdate1"
+              "title": "Tenta Prep"
             }
           }
         ],
@@ -392,13 +392,15 @@
   },
   "active": "778dd10a5b2ea364",
   "lastOpenFiles": [
-    "ObjectUpdate 1.canvas",
-    "Tenta Prep.canvas",
     "ObjectUpdate1.canvas",
-    "Game Object Update Loop 1.md",
-    "Tenta Prep 1.canvas",
+    "Tenta Prep.canvas",
+    "Move flow Can.canvas",
+    "Saved Tenta stuff",
+    "Saved Tenta stuff/Move flow.md",
     "Tenta Prepa.canvas",
-    "Game Object Update Loop.md",
+    "Saved Tenta stuff/Game Object Update Loop.md",
+    "ObjectUpdate 1.canvas",
+    "Tenta Prep 1.canvas",
     "LAgebra/~$LA02 - Vektorer del 2.pptx",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
     "CPPFördjupning/#4 QrikkOptimize - Copy/Uppgift 4 - Optimize Prime.pdf",
@@ -411,13 +413,10 @@
     "CPPFördjupning/#3 QrikkOjson_TGA/CPPF-05 - Trådning I.pdf",
     "CPPFördjupning/#3 QrikkOjson_TGA/CPPF-04 - Datadriven utveckling & Sekventiella containers.pdf",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled 1.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas",
     "CPPFördjupning/#4 QrikkOptimize/Uppgift 4 - Optimize Prime.pdf",
     "LAgebra/Teori 02 - Vektorer[Facit].pdf",
-    "LAgebra/Teori 02 - Vektorer.pdf",
     "CPPFördjupning/1-2/Untitled.md",
     "CPPFördjupning/1-2/TGE  Helicopter GameWorld Code.md",
     "CPPFördjupning/Welcome.md",
@@ -434,7 +433,6 @@
     "CPPIntro/Uppgift 7 Vector/FixedVector.md",
     "CPPIntro/Reusable Class Canvas/SetName Janky Temp.md",
     "Welcome.md",
-    "Untitled.md",
     "TGE  Helicopter GameWorld Code.md",
     "#3 QrikkOjson_TGA/json_guide_struct1.png",
     "#3 QrikkOjson_TGA/json_guide_struct.png",
