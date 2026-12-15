@@ -81,19 +81,135 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
+                "file": "Tenta Prep.canvas",
                 "viewState": {
-                  "x": -139.53125,
-                  "y": 25.000004157424087,
-                  "zoom": 0
+                  "x": 195.1362589750791,
+                  "y": -1072.0748024815716,
+                  "zoom": -0.11343406353661908
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "GameWorld"
+              "title": "Tenta Prep"
+            }
+          },
+          {
+            "id": "0b5ab7367a77062f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Tenta Prep.canvas",
+                "viewState": {
+                  "x": 1122.5,
+                  "y": 360,
+                  "zoom": -2.8462196411119676
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Tenta Prep"
+            }
+          },
+          {
+            "id": "03c4c01e0811373d",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "ObjectUpdate.canvas",
+                "viewState": {
+                  "x": 0.5,
+                  "y": 0,
+                  "zoom": -0.4554296880798011
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "ObjectUpdate"
+            }
+          },
+          {
+            "id": "9431ead1117de86e",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Tenta Prepa.canvas",
+                "viewState": {
+                  "x": 1122.5,
+                  "y": 360,
+                  "zoom": -2.8462196411119676
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Tenta Prepa"
+            }
+          },
+          {
+            "id": "e732a35ab49e9b8f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Tenta Prepa.canvas",
+                "viewState": {
+                  "x": 1122.5,
+                  "y": 360,
+                  "zoom": -2.8462196411119676
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Tenta Prepa"
+            }
+          },
+          {
+            "id": "fa391e0823c0a9d7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game Object Update Loop 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Game Object Update Loop 1"
+            }
+          },
+          {
+            "id": "7c1729fb7f717aa5",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "ObjectUpdate1.canvas",
+                "viewState": {
+                  "x": 0.5,
+                  "y": 0,
+                  "zoom": -0.4554296880798011
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "ObjectUpdate1"
+            }
+          },
+          {
+            "id": "778dd10a5b2ea364",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "ObjectUpdate1.canvas",
+                "viewState": {
+                  "x": 0.5,
+                  "y": 0,
+                  "zoom": -0.4554296880798011
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "ObjectUpdate1"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -265,17 +381,26 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "fa8e2d5392d4dc8f",
+  "active": "778dd10a5b2ea364",
   "lastOpenFiles": [
+    "ObjectUpdate 1.canvas",
+    "Tenta Prep.canvas",
+    "ObjectUpdate1.canvas",
+    "Game Object Update Loop 1.md",
+    "Tenta Prep 1.canvas",
+    "Tenta Prepa.canvas",
+    "Game Object Update Loop.md",
+    "LAgebra/~$LA02 - Vektorer del 2.pptx",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
     "CPPFördjupning/#4 QrikkOptimize - Copy/Uppgift 4 - Optimize Prime.pdf",
     "CPPFördjupning/#4 QrikkOptimize - Copy/Untitled.canvas",
     "CPPFördjupning/#4 QrikkOptimize - Copy",
@@ -289,17 +414,10 @@
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled 1.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled.canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/ObstacleHandler.canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Go.canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
-    "CPPFördjupning/Tenta Prep.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/SpriteObject.canvas",
     "CPPFördjupning/#4 QrikkOptimize/Uppgift 4 - Optimize Prime.pdf",
     "LAgebra/Teori 02 - Vektorer[Facit].pdf",
     "LAgebra/Teori 02 - Vektorer.pdf",
-    "LAgebra/Teori 01 - Komma igång[Facit].pdf",
-    "LAgebra/Teori 01 - Komma igång.pdf",
     "CPPFördjupning/1-2/Untitled.md",
     "CPPFördjupning/1-2/TGE  Helicopter GameWorld Code.md",
     "CPPFördjupning/Welcome.md",

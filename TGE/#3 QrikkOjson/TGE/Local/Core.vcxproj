@@ -176,7 +176,6 @@
     <ClInclude Include="..\Source\Core\tge\graphics\Camera.h" />
     <ClInclude Include="..\Source\Core\tge\imgui\ImGuiPropertyEditor.h" />
     <ClInclude Include="..\Source\Core\tge\loaders\tgaloader.h" />
-    <ClInclude Include="..\Source\Core\tge\log\Log.h" />
     <ClInclude Include="..\Source\Core\tge\math\BoxSphereBounds.h" />
     <ClInclude Include="..\Source\Core\tge\math\CommonMath.h" />
     <ClInclude Include="..\Source\Core\tge\math\FMath.h" />
@@ -213,7 +212,6 @@
     <ClCompile Include="..\Source\Core\tge\graphics\Camera.cpp" />
     <ClCompile Include="..\Source\Core\tge\imgui\ImGuiPropertyEditor.cpp" />
     <ClCompile Include="..\Source\Core\tge\loaders\tgaloader.cpp" />
-    <ClCompile Include="..\Source\Core\tge\log\Log.cpp" />
     <ClCompile Include="..\Source\Core\tge\math\CommonMath.cpp" />
     <ClCompile Include="..\Source\Core\tge\math\FMath.cpp" />
     <ClCompile Include="..\Source\Core\tge\noise\PerlinNoise.cpp" />

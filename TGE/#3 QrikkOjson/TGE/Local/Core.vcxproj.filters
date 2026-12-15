@@ -25,9 +25,6 @@
     <Filter Include="tge\loaders">
       <UniqueIdentifier>{1E136DD2-8AC8-E5C7-13BD-DF9E7F71DCCB}</UniqueIdentifier>
     </Filter>
-    <Filter Include="tge\log">
-      <UniqueIdentifier>{76C8A5DC-E2A7-2478-EBBF-AF4E571E8BD9}</UniqueIdentifier>
-    </Filter>
     <Filter Include="tge\math">
       <UniqueIdentifier>{1E2A5F71-0AF7-B97C-3310-A8241F3CEF0A}</UniqueIdentifier>
     </Filter>
@@ -96,9 +93,6 @@
     </ClInclude>
     <ClInclude Include="..\Source\Core\tge\loaders\tgaloader.h">
       <Filter>tge\loaders</Filter>
-    </ClInclude>
-    <ClInclude Include="..\Source\Core\tge\log\Log.h">
-      <Filter>tge\log</Filter>
     </ClInclude>
     <ClInclude Include="..\Source\Core\tge\math\BoxSphereBounds.h">
       <Filter>tge\math</Filter>
@@ -195,9 +189,6 @@
     </ClCompile>
     <ClCompile Include="..\Source\Core\tge\loaders\tgaloader.cpp">
       <Filter>tge\loaders</Filter>
-    </ClCompile>
-    <ClCompile Include="..\Source\Core\tge\log\Log.cpp">
-      <Filter>tge\log</Filter>
     </ClCompile>
     <ClCompile Include="..\Source\Core\tge\math\CommonMath.cpp">
       <Filter>tge\math</Filter>
