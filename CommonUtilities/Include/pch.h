@@ -6,13 +6,13 @@
 
 #ifndef PCH_H
 #define PCH_H
+
+#include "TemplateUtilities.h"
 #include "FixedVector.h"
 #include "Timer.h"
-#include "UtilityFunctions.h"
 #include "Vector.h"
-#include "Vector2.h"
-#include "Vector3.h"
-#include "Vector4.h"
+#include "Line.h"
+#include "Plane.h"
 // add headers that you want to pre-compile here
 
 #endif //PCH_H

@@ -11,10 +11,17 @@
             "id": "b6f6a9acefbb0c4e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "canvas",
+              "state": {
+                "file": "CPPFördjupning/Tenta Prep.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Tenta Prep"
             }
           }
         ]
@@ -200,6 +207,9 @@
   },
   "active": "01288612a8f54e69",
   "lastOpenFiles": [
+    "CPPFördjupning/#4 QrikkOptimize/Untitled.canvas",
+    "CPPFördjupning/Tenta Prep.canvas",
+    "CPPFördjupning/#4 QrikkOptimize/Uppgift 4 - Optimize Prime.pdf",
     "LAgebra/Teori 02 - Vektorer[Facit].pdf",
     "LAgebra/Teori 02 - Vektorer.pdf",
     "LAgebra/Teori 01 - Komma igång[Facit].pdf",
@@ -209,8 +219,6 @@
     "LAgebra/LA02 - Vektorer del 2.pptx",
     "LAgebra/LA01 - Vektorer.pptx",
     "LAgebra/LA01 - Vektorer.pdf",
-    "LAgebra/LA00 - Kursintroduktion.pdf",
-    "LAgebra/LA00 - Introduktion.pptx",
     "CPPFördjupning/1-2/single canvas/Keys.canvas",
     "CPPFördjupning/1-2/Untitled.md",
     "CPPFördjupning/1-2/TGE  Helicopter GameWorld Code.md",
@@ -225,7 +233,6 @@
     "CPPFördjupning/Untitled.md",
     "CPPFördjupning/TGE  Helicopter GameWorld Code.md",
     "CPPFördjupning/SpriteObject.canvas",
-    "CPPFördjupning/Player.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct1.png",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct.png",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide.png",

@@ -1,371 +1,194 @@
 #pragma once
 #include <cassert>
+
 namespace CommonUtilities
 {
-	/// <summary>
-	/// Implements a class with similar interface to std::vector, but stores data inlined in the class with a fixed
-	///storage capacity.
-	 //</summary>
-	// <typeparam name="Type"></typeparam>
-	// <typeparam name="SizeType"></typeparam>
-	// <typeparam name="CAPACITY"></typeparam>
-	///// 
-	template <typename Type, unsigned int CAPACITY, typename SizeType = unsigned int>
+	template <typename Type, typename unsigned int CAPACITY, typename SizeType = unsigned int>
 	class FixedVector
 	{
 	public:
 		typedef Type* iterator;
 		typedef const Type* const_iterator;
 
-		FixedVector();
-		FixedVector(const FixedVector& aFixedVector);
-		~FixedVector();
-		FixedVector& operator=(const FixedVector& aFixedVector);
+		FixedVector()
+		{
 
-		Type& front();
-		const Type& front() const;
-		Type& back();
-		const Type& back() const;
+		}
+		FixedVector(const FixedVector& aFixedVector)
+		{
+			*this = aFixedVector;
+		}
+		~FixedVector()
+		{
+			clear();
+		}
+		FixedVector& operator=(const FixedVector& aFixedVector)
+		{
+			this->~FixedVector();
+			for (SizeType i = 0; i < CAPACITY; i++)
+			{
+				myStorage[i] = aFixedVector[i];
+				mySize++;
+			}
+			return *this;
+		}
 
-		Type& at(SizeType aIndex);
-		const Type& at(SizeType aIndex) const;
+		Type& front()
+		{
+			assert(!empty());
+			return myStorage[0];
+		}
+		const Type& front() const
+		{
+			assert(!empty());
+			return myStorage[0];
+		}
+		Type& back()
+		{
+			assert(!empty());
+			return myStorage[size() - 1];
+		}
+		const Type& back() const
+		{
+			assert(!empty());
+			return myStorage[size() - 1];
+		}
 
-		const Type& operator[](SizeType aIndex) const;
-		Type& operator[](SizeType aIndex);
+		Type& at(SizeType aIndex)
+		{
+			assert(!empty() && aIndex >= 0 && aIndex < mySize);
+			return myStorage[aIndex];
+		}
+		const Type& at(SizeType aIndex) const
+		{
+			assert(!empty() && aIndex >= 0 && aIndex < mySize);
+			return myStorage[aIndex];
+		}
 
-		void push_back(const Type& aObject);
-		void insert(iterator aIterator, const Type& aObject);
-		void erase(iterator aIterator);
-		void pop_back();
+		const Type& operator[](SizeType aIndex) const
+		{
+			return at(aIndex);
+		}
+		Type& operator[](SizeType aIndex)
+		{
+			return at(aIndex);
+		}
 
-		iterator begin();
-		const_iterator begin() const;
-		const_iterator cbegin() const;
+		void push_back(const Type& aObject)
+		{
+			AddObjectAtEnd(aObject); //double check uppgift
+		}
+		void insert(iterator aIterator, const Type& aObject)
+		{
+			assert(mySize < CAPACITY && aIterator >= begin() && aIterator <= end());
+			if (empty())
+			{
+				push_back(aObject);
+				return;
+			}
 
-		iterator end();
-		const_iterator end() const;
-		const_iterator cend() const;
+			iterator reverseIterator = end();
+			while (reverseIterator != aIterator)
+			{
+				*reverseIterator = *(reverseIterator - 1);
+				reverseIterator--;
+			}
+			*aIterator = aObject;
+			mySize++;
+		}
+		void erase(iterator aIterator)
+		{
+			assert(mySize > 0 && aIterator >= begin() && aIterator < end());
+			const iterator lastPtr = end() - 1;
+			while (aIterator != lastPtr)
+			{
+				*aIterator = *(aIterator + 1);
+				aIterator++;
+			}
+			pop_back();
+		}
+		void pop_back()
+		{
+			myStorage[--mySize].~Type();
+		}
 
-		void clear();
-		void resize(SizeType newSize);
-		void resize(SizeType newSize, const Type& value);
+		iterator begin()
+		{
+			return &myStorage[0];
+		}
+		const_iterator begin() const
+		{
+			return &myStorage[0];
+		}
+		const_iterator cbegin() const
+		{
+			return begin();
+		}
 
-		bool empty() const;
-		SizeType size() const;
-		SizeType capacity() const;
+		iterator end()
+		{
+			return &myStorage[size()];
+		}
+		const_iterator end() const
+		{
+			return &myStorage[size()];
+		}
+		const_iterator cend() const
+		{
+			return end();
+		}
+
+		void clear()
+		{
+			while (!empty())
+			{
+				pop_back();
+			}
+		}
+		void resize(SizeType newSize)
+		{
+			assert(newSize < CAPACITY);
+			mySize = newSize;
+		}
+		void resize(SizeType newSize, const Type& value)
+		{
+			SizeType filledSize = mySize;
+			resize(newSize);
+			while (filledSize < newSize)
+			{
+				myStorage[filledSize] = value;
+				filledSize++;
+			}
+		}
+
+		bool empty() const
+		{
+			return size() <= 0;
+		}
+		SizeType size() const
+		{
+			return mySize;
+		}
+		SizeType capacity() const
+		{
+			return CAPACITY;
+		}
 
 	private:
 		SizeType mySize = 0;
-		bool myIsAsserted = false;
 		Type myStorage[CAPACITY]; //<- for G
-		//alignas(Type) char myStorage[sizeof(Type) * CAPACITY]; // <- needed for VG
+		//alignas(Type) char myStorage[sizeof(Type) * CAPACITY]; // <- needed for VG 
+
+	private:
+		void AddObjectAtEnd(const Type& aObject)
+		{
+			assert(size() < capacity());
+			myStorage[size()] = Type(aObject);
+			mySize++;
+		}
+		Type& GetElement(int aIndex)
+		{
+			return myStorage[aIndex];
+		}
 	};
 }
-
-namespace CommonUtilities
-{
-	template<typename Type, unsigned int CAPACITY, typename SizeType>
-
-	FixedVector<Type, CAPACITY, SizeType>::FixedVector()
-	{}
-	template<typename Type, unsigned int CAPACITY, typename SizeType>
-
-	FixedVector<Type, CAPACITY, SizeType>::FixedVector(const FixedVector& aFixedVector)
-	{
-		for (SizeType i = 0; i < CAPACITY; i++)
-		{
-			myStorage[i] = aFixedVector[i];
-		}
-		 *this = aFixedVector;
-	}
-	template<typename Type, unsigned int CAPACITY, typename SizeType>
-
-	FixedVector<Type, CAPACITY, SizeType>::~FixedVector()
-	{}
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	CommonUtilities::FixedVector<Type, CAPACITY, SizeType>& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::operator
-		=(const FixedVector& aFixedVector)
-	{
-		
-		if (this != &aFixedVector)
-		{
-			mySize = CAPACITY;
-			for (SizeType i = 0; i < mySize; i++)
-			{
-				myStorage[i] = aFixedVector[i];
-			}
-		}
-		return *this;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::front()
-	{
-		myIsAsserted = (mySize > 0);
-	
-		if (!myIsAsserted)
-		{
-			throw "Front failed";
-		}
-		assert(myIsAsserted);
-		return myStorage[0];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	const Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::front() const
-	{
-		myIsAsserted = (mySize >= 0);
-		if (!myIsAsserted)
-		{
-			throw "Front failed";
-		}
-		assert(myIsAsserted);
-		return  myStorage[0];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::back()
-	{
-		myIsAsserted = (mySize > 0);
-	
-		if (!myIsAsserted)
-		{
-			throw "Back Failed";
-		}
-		assert(myIsAsserted);
-	
-		return myStorage[mySize-1];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	const Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::back() const
-	{
-		myIsAsserted = (mySize > 0);
-		if (!myIsAsserted)
-		{
-			throw "Back Failed";
-		}
-		assert(myIsAsserted);
-
-		return myStorage[mySize - 1];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::at(SizeType aIndex)
-	{
-		myIsAsserted = (aIndex < CAPACITY);
-		if (!myIsAsserted)
-		{
-			throw "At Failed";
-		}
-		assert(myIsAsserted);
-		return myStorage[aIndex];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	const Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::at(SizeType aIndex) const
-	{
-		myIsAsserted = (aIndex < mySize && aIndex >= 0);
-
-		if (!myIsAsserted)
-		{
-			throw "At failed";
-		}
-		assert(myIsAsserted);
-		return myStorage[aIndex];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	const Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::operator[](SizeType aIndex) const
-	{
-	
-		return myStorage[aIndex];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	Type& CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::operator[](SizeType aIndex)
-	{
-		myIsAsserted = (aIndex < mySize && aIndex >= 0);
-
-		if (!myIsAsserted)
-		{
-		 throw "Operator failed";
-		}
-		assert(myIsAsserted);
-
-		return myStorage[aIndex];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::push_back(const Type& aObject)
-	{
-		myIsAsserted = (mySize < CAPACITY);
-		if (mySize >= CAPACITY)
-		{
-			throw "PushBack failed";
-		}
-		assert(myIsAsserted);
-	
-		myStorage[mySize] = aObject;
-		mySize++;
-
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::insert(iterator aIterator, const Type& aObject)
-	{
-		myIsAsserted= (mySize < CAPACITY && aIterator >= &myStorage[0] && aIterator <= &myStorage[mySize]);
-		
-		if (!myIsAsserted)
-		{
-			throw "Insert failed";
-		}
-		assert(myIsAsserted);
-		if (mySize == 0)
-		{
-			push_back(aObject);
-			return;
-		}
-
-		for (iterator i = end(); i > aIterator; i--)
-		{
-			*i = *(i - 1);
-		}
-		*aIterator = aObject;
-		++mySize;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::erase(iterator aIterator)
-	{
-		myIsAsserted = (mySize >0  && aIterator >= &myStorage[0] && aIterator < &myStorage[mySize]);
-		if (!myIsAsserted)
-		{
-			throw "Erase failed";
-		}
-		assert(myIsAsserted);
-
-		for (iterator i = aIterator; i < end()-1; i++)
-		{
-
-			*i = *(i + 1);
-		}
-
-		pop_back();
-
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::pop_back()
-	{
-
-		--mySize;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::iterator CommonUtilities::FixedVector<Type, CAPACITY,
-		SizeType>::begin()
-	{
-		return &myStorage[0];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::const_iterator CommonUtilities::FixedVector<Type,
-		CAPACITY, SizeType>::begin() const
-	{
-
-		return &myStorage[0];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::const_iterator CommonUtilities::FixedVector<Type,
-		CAPACITY, SizeType>::cbegin() const
-	{
-		return &myStorage[0];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::iterator CommonUtilities::FixedVector<Type, CAPACITY,
-		SizeType>::end()
-	{
-		return &myStorage[mySize];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::const_iterator CommonUtilities::FixedVector<Type,
-		CAPACITY, SizeType>::end() const
-	{
-		return &myStorage[mySize];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	typename CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::const_iterator CommonUtilities::FixedVector<Type,
-		CAPACITY, SizeType>::cend() const
-	{
-		return &myStorage[mySize];
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::clear()
-	{
-
-		mySize = 0;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::resize(SizeType newSize)
-	{
-		if (newSize > CAPACITY)
-		{
-			throw "resize failed";
-		}
-		assert(newSize < CAPACITY);
-		mySize = newSize;
-
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	void CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::resize(SizeType newSize, const Type& value)
-	{
-		if (newSize > CAPACITY)
-		{
-			throw "resize failed";
-		}
-		assert(newSize < CAPACITY);
-
-		SizeType a = mySize;
-		mySize = newSize;
-		for (SizeType i = newSize; i > a; i--)
-		{
-			myStorage[i - 1] = value;
-		}
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	bool CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::empty() const
-	{
-		if (mySize == 0)
-		{
-			return true;
-		}
-		return false;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	SizeType CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::size() const
-	{
-
-		return mySize;
-	}
-
-	template <typename Type, unsigned int CAPACITY, typename SizeType>
-	SizeType CommonUtilities::FixedVector<Type, CAPACITY, SizeType>::capacity() const
-	{
-
-		return CAPACITY;
-
-	}
-
-
-}
-

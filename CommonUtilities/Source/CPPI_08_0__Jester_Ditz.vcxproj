@@ -164,15 +164,10 @@
   <ItemGroup>
     <ClInclude Include="..\Include\FixedVector.h" />
     <ClInclude Include="..\Include\Timer.h" />
-    <ClInclude Include="..\Include\UtilityFunctions.h" />
     <ClInclude Include="..\Include\Vector.h" />
     <ClInclude Include="..\Include\Vector2.h" />
     <ClInclude Include="..\Include\Vector3.h" />
     <ClInclude Include="..\Include\Vector4.h" />
-    <ClInclude Include="Vector.h" />
-    <ClInclude Include="Vector2.h" />
-    <ClInclude Include="Vector3.h" />
-    <ClInclude Include="Vector4.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp" />
