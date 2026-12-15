@@ -23,8 +23,77 @@
               "icon": "lucide-layout-dashboard",
               "title": "Tenta Prep"
             }
+          },
+          {
+            "id": "dd9d05d3c410e5f7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
+                "viewState": {
+                  "x": -120,
+                  "y": -161,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "GameWorld"
+            }
+          },
+          {
+            "id": "e25cdc0afaba0e9d",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Go.canvas",
+                "viewState": {
+                  "x": 49.5,
+                  "y": -299,
+                  "zoom": -0.4093509993900379
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Go"
+            }
+          },
+          {
+            "id": "f164797dbd20715a",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/ObstacleHandler.canvas",
+                "viewState": {
+                  "x": -1005,
+                  "y": 169,
+                  "zoom": -1.0387253692717615
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "ObstacleHandler"
+            }
+          },
+          {
+            "id": "fa8e2d5392d4dc8f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
+                "viewState": {
+                  "x": -963.3636732988613,
+                  "y": 70.76522111685648,
+                  "zoom": -1.1777774631993134
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Player"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -205,10 +274,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "01288612a8f54e69",
+  "active": "fa8e2d5392d4dc8f",
   "lastOpenFiles": [
-    "CPPFördjupning/#4 QrikkOptimize/Untitled.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled 1.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/ObstacleHandler.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Go.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
     "CPPFördjupning/Tenta Prep.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Welcome.md",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/SpriteObject.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
+    "CPPFördjupning/#4 QrikkOptimize/Untitled.canvas",
     "CPPFördjupning/#4 QrikkOptimize/Uppgift 4 - Optimize Prime.pdf",
     "LAgebra/Teori 02 - Vektorer[Facit].pdf",
     "LAgebra/Teori 02 - Vektorer.pdf",
@@ -217,22 +296,13 @@
     "LAgebra/LA05 - Linjer och plan.pptx",
     "LAgebra/LA03 - Tillämpning vektormatematik för spelutveckling.pptx",
     "LAgebra/LA02 - Vektorer del 2.pptx",
-    "LAgebra/LA01 - Vektorer.pptx",
-    "LAgebra/LA01 - Vektorer.pdf",
     "CPPFördjupning/1-2/single canvas/Keys.canvas",
     "CPPFördjupning/1-2/Untitled.md",
     "CPPFördjupning/1-2/TGE  Helicopter GameWorld Code.md",
     "CPPFördjupning/1-2/SpriteObject.canvas",
-    "CPPFördjupning/1-2/Player.canvas",
-    "CPPFördjupning/1-2/ObstacleHandler.canvas",
-    "CPPFördjupning/1-2/Go.canvas",
-    "CPPFördjupning/1-2/GameWorld.canvas",
-    "CPPFördjupning/1-2/2. Flappy HeliCopter.canvas",
-    "CPPFördjupning/1-2/1. Pong.canvas",
     "CPPFördjupning/Welcome.md",
     "CPPFördjupning/Untitled.md",
     "CPPFördjupning/TGE  Helicopter GameWorld Code.md",
-    "CPPFördjupning/SpriteObject.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct1.png",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct.png",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide.png",

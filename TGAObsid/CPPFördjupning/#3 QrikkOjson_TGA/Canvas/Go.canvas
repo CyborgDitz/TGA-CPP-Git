@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"7f29c2f44f77068d","type":"text","text":"Update","x":-361,"y":-316,"width":341,"height":156},
+		{"id":"5bd72af5f06aac92","type":"text","text":"Init","x":-315,"y":-440,"width":250,"height":60},
+		{"id":"b52459e90b28661e","type":"text","text":"Windows App Init","x":-315,"y":-560,"width":250,"height":60},
+		{"id":"16b71005f0b5ec7c","type":"text","text":"Exit","x":-315,"y":-100,"width":250,"height":60},
+		{"id":"3928cdf5be053082","type":"file","file":"GameWorld.canvas","x":60,"y":-438,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"24c27bdf25144f89","fromNode":"b52459e90b28661e","fromSide":"bottom","toNode":"5bd72af5f06aac92","toSide":"top"},
+		{"id":"433bb656154dcc1c","fromNode":"5bd72af5f06aac92","fromSide":"bottom","toNode":"7f29c2f44f77068d","toSide":"top"},
+		{"id":"0250eaf6d78af095","fromNode":"7f29c2f44f77068d","fromSide":"bottom","toNode":"16b71005f0b5ec7c","toSide":"top"},
+		{"id":"9cd988ca146116e8","fromNode":"7f29c2f44f77068d","fromSide":"right","toNode":"3928cdf5be053082","toSide":"left"},
+		{"id":"fab009649f228176","fromNode":"5bd72af5f06aac92","fromSide":"right","toNode":"3928cdf5be053082","toSide":"left"},
+		{"id":"8d141c0b94bfcb84","fromNode":"16b71005f0b5ec7c","fromSide":"right","toNode":"3928cdf5be053082","toSide":"left"}
+	]
+}

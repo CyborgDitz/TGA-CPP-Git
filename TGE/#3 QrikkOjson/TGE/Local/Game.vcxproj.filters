@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="CommonUtilities">
+      <UniqueIdentifier>{AA29E689-16B5-534E-1FC6-D6428BD0AF4E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\FixedVector.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\GameData.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Line.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Plane.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\TemplateUtilities.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Timer.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Vector.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Vector2.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Vector3.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\Vector4.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\CommonUtilities\pch.h">
+      <Filter>CommonUtilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Source\Game\source\GameData.h" />
+    <ClInclude Include="..\Source\Game\source\GameWorld.h" />
+    <ClInclude Include="..\Source\Game\source\Go.h" />
+    <ClInclude Include="..\Source\Game\source\ObstacleHandler.h" />
+    <ClInclude Include="..\Source\Game\source\QrikkeyData.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Source\Game\source\CommonUtilities\pch.cpp">
+      <Filter>CommonUtilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Source\Game\source\GameWorld.cpp" />
+    <ClCompile Include="..\Source\Game\source\Go.cpp" />
+    <ClCompile Include="..\Source\Game\source\ObstacleHandler.cpp" />
+    <ClCompile Include="..\Source\Game\source\QrikkeyData.cpp" />
+  </ItemGroup>
+</Project>

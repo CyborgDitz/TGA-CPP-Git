@@ -1,0 +1,50 @@
+
+{
+  
+  "Qrikko":
+  {
+    
+    "TextData": 
+    {
+      "GameName" : "Qrikkopter",
+      "Start" : "Get ready... set.. '\n' Qrikkopter! '\n' Try not to Qrikket...",
+      "Title":
+      [
+        {"Text" : "The beans are a lie", "x" : 0.0, "y" : 0.96},
+        {"Text" : "A game made by goofs, for goofs", "x" : 0.5, "y" : 0.1},
+        {"Text" : "Press <Enter> to start, and <space> to flap your coptery wings", "x" : 0.3, "y" : 0.9},
+        {"Text" : "Score increases speed of obstacles!", "x" : 0.1, "y" : 0.2},
+        {"Text" : "Psst, press 'Q' or 'S'  to enable cheats\n            (zero collision, get 5000 score)!", "x" : 0.5, "y" : 0.7}
+      ]
+    },
+       "Qrikkopter": 
+    {
+      "Grav": 0.8,
+      "FlyUp": 0.4
+    },
+
+    "Obstacles": 
+    {
+      "Qrikkocity": 0.35,
+      "SkillDiff": 0.1,
+      "Width": 0.1,
+      "Height": 0.2
+    },
+    "Images": 
+    {
+      "TgaLogo" : "Sprites/tga_w.dds",
+      "Obstacle": "Sprites/MetalBlock.png",
+       "Player" :"Sprites/Helicopter.png",
+       "Title":
+      [
+        {"Path" : "Sprites/tga_w.dds", "x" : 0.5, "y" : 0.8},
+        {"Path" : "Sprites/MetalBlock.png", "x" : 0.7, "y" : 0.6},
+        {"Path" : "Sprites/MetalBlock.png", "x" : 0.7, "y" : 0.3},
+        {"Path" : "Sprites/Helicopter.png", "x" : 0.6, "y" : 0.4},
+        {"Path" : "Sprites/Helicopter.png", "x" : 0.1, "y" : 0.4},
+        {"Path" : "Sprites/Helicopter.png", "x" : 0.1, "y" : 0.5},
+        {"Path" : "Sprites/Helicopter.png", "x" : 0.1, "y" : 0.6}
+      ]  
+      }
+  }
+}
