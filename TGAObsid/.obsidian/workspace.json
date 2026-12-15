@@ -81,15 +81,15 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
+                "file": "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
                 "viewState": {
-                  "x": -963.3636732988613,
-                  "y": 70.76522111685648,
-                  "zoom": -1.1777774631993134
+                  "x": -139.53125,
+                  "y": 25.000004157424087,
+                  "zoom": 0
                 }
               },
               "icon": "lucide-layout-dashboard",
-              "title": "Player"
+              "title": "GameWorld"
             }
           }
         ],
@@ -276,6 +276,16 @@
   },
   "active": "fa8e2d5392d4dc8f",
   "lastOpenFiles": [
+    "CPPFördjupning/#4 QrikkOptimize - Copy/Uppgift 4 - Optimize Prime.pdf",
+    "CPPFördjupning/#4 QrikkOptimize - Copy/Untitled.canvas",
+    "CPPFördjupning/#4 QrikkOptimize - Copy",
+    "CPPFördjupning/#4 QrikkOptimize/Untitled.canvas",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Welcome.md",
+    "CPPFördjupning/#3 QrikkOjson_TGA/json_guide.png",
+    "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct.png",
+    "CPPFördjupning/#3 QrikkOjson_TGA/CPPF-05 - Trådning I.pdf",
+    "CPPFördjupning/#3 QrikkOjson_TGA/CPPF-04 - Datadriven utveckling & Sekventiella containers.pdf",
+    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled 1.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Untitled.canvas",
@@ -284,28 +294,18 @@
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/GameWorld.canvas",
     "CPPFördjupning/Tenta Prep.canvas",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Welcome.md",
     "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/SpriteObject.canvas",
-    "CPPFördjupning/#3 QrikkOjson_TGA/Canvas/Player.canvas",
-    "CPPFördjupning/#4 QrikkOptimize/Untitled.canvas",
     "CPPFördjupning/#4 QrikkOptimize/Uppgift 4 - Optimize Prime.pdf",
     "LAgebra/Teori 02 - Vektorer[Facit].pdf",
     "LAgebra/Teori 02 - Vektorer.pdf",
     "LAgebra/Teori 01 - Komma igång[Facit].pdf",
     "LAgebra/Teori 01 - Komma igång.pdf",
-    "LAgebra/LA05 - Linjer och plan.pptx",
-    "LAgebra/LA03 - Tillämpning vektormatematik för spelutveckling.pptx",
-    "LAgebra/LA02 - Vektorer del 2.pptx",
-    "CPPFördjupning/1-2/single canvas/Keys.canvas",
     "CPPFördjupning/1-2/Untitled.md",
     "CPPFördjupning/1-2/TGE  Helicopter GameWorld Code.md",
-    "CPPFördjupning/1-2/SpriteObject.canvas",
     "CPPFördjupning/Welcome.md",
     "CPPFördjupning/Untitled.md",
     "CPPFördjupning/TGE  Helicopter GameWorld Code.md",
     "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct1.png",
-    "CPPFördjupning/#3 QrikkOjson_TGA/json_guide_struct.png",
-    "CPPFördjupning/#3 QrikkOjson_TGA/json_guide.png",
     "CPPIntro/Diablo/Questions Diablo.md",
     "CPPIntro/Diablo/Pasted image 20261009091820.png",
     "CPPIntro/Diablo/Pasted image 20261009091719.png",
