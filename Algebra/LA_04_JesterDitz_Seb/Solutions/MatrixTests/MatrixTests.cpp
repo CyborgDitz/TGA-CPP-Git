@@ -16,7 +16,7 @@ namespace MatrixTests
 		{
 			Matrix3x3<int> matrix;
 			matrix(1, 2) = 6;
-			Assert::AreEqual(matrix(1, 2), 6);
+			Assert::AreEqual(6, matrix(1, 2));
 		}
 		TEST_METHOD(Add)
 		{
@@ -29,8 +29,8 @@ namespace MatrixTests
 			Matrix3x3<int> matrixC;
 			matrixC = matrixA + matrixB;
 
-			Assert::AreEqual(matrixA(1, 2), 15);
-			Assert::AreEqual(matrixC(1, 2), 24);
+			Assert::AreEqual(15, matrixA(1, 2));
+			Assert::AreEqual(24,matrixC(1, 2));
 		}
 		TEST_METHOD(Subtract)
 		{
@@ -39,11 +39,35 @@ namespace MatrixTests
 			matrixA(1, 2) = 6;
 			matrixB(1, 2) = 9;
 			matrixA += matrixB;
-			Assert::AreEqual(matrixA(1, 2), 15);
+			Assert::AreEqual(15, matrixA(1, 2));
 		}
 		TEST_METHOD(Multiply)
 		{
+			Matrix3x3<int> matrixA;
+			Matrix3x3<int> matrixB;
 
+			for (int row = 0; row < 3; row++)
+			{
+				for (int column = 0; column < 3; column++)
+				{
+					matrixA(row, column) = row + column * 3;
+					matrixB(row, column) = 2;
+				}
+			}
+
+			Matrix3x3<int> matrixC = matrixA * matrixB;
+			matrixB *= matrixA;
+
+			for (int row = 0; row < 3; row++)
+			{
+				for (int column = 0; column < 3; column++)
+				{
+					Vector3<int> matrix1Row = matrixA.GetRow(row);
+					Vector3<int> value2Row = Vector3<int>(2,2,2);
+					Assert::AreEqual(matrix1Row.Dot(value2Row), matrixC(column, row));
+					Assert::AreEqual(matrix1Row.Dot(value2Row), matrixB(column, row));
+				}
+			}
 		}
 		TEST_METHOD(MultiplyVector)
 		{

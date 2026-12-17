@@ -1,4 +1,6 @@
 #pragma once
+#include "../Vectors/Vector3.h"
+
 namespace CommonUtilities
 {
 	template<typename T>
@@ -16,7 +18,7 @@ namespace CommonUtilities
 			{
 				for (size_t column = 0; column < 3; column++)
 				{
-					myData[row][column] = aMatrix.myData[row][column];
+					myData[column][row] = aMatrix.myData[column][row];
 				}
 			}
 			return *this;
@@ -38,7 +40,7 @@ namespace CommonUtilities
 			{
 				for (size_t column = 0; column < 3; column++)
 				{
-					myData[row][column] += rhs.myData[row][column];
+					myData[column][row] += rhs.myData[column][row];
 				}
 			}
 			return *this;
@@ -50,42 +52,108 @@ namespace CommonUtilities
 			{
 				for (size_t column = 0; column < 3; column++)
 				{
-					toReturn.myData[row][column] += rhs.myData[row][column];
+					toReturn.myData[column][row] += rhs.myData[column][row];
 				}
 			}
 			return toReturn;
 		}
+
 		Matrix3x3<T>& operator-= (Matrix3x3<T> rhs)
 		{
 			for (size_t row = 0; row < 3; row++)
 			{
 				for (size_t column = 0; column < 3; column++)
 				{
-					myData[row][column] -= rhs.myData[row][column];
+					myData[column][row] -= rhs.myData[column][row];
 				}
 			}
 			return *this;
 		}
-		Matrix3x3<T>& operator- (Matrix3x3<T> rhs)
+		Matrix3x3<T> operator- (Matrix3x3<T> rhs)
 		{
 			Matrix3x3<T> toReturn = *this;
 			for (size_t row = 0; row < 3; row++)
 			{
 				for (size_t column = 0; column < 3; column++)
 				{
-					toReturn.myData[row][column] -= rhs.myData[row][column];
+					toReturn.myData[column][row] -= rhs.myData[column][row];
 				}
 			}
 			return toReturn;
 		}
 
-		T& operator()(const int aRow, const int aColumn)
+		Matrix3x3<T>& operator*= (T rhs)
 		{
-			return myData[aRow][aColumn];
+			for (size_t row = 0; row < 3; row++)
+			{
+				for (size_t column = 0; column < 3; column++)
+				{
+					myData[column][row] *= rhs;
+				}
+			}
 		}
-		const T& operator()(const int aRow, const int aColumn) const
+		Matrix3x3<T> operator* (T rhs)
 		{
-			return myData[aRow][aColumn];
+			Matrix3x3<T> toReturn = *this;
+			for (size_t row = 0; row < 3; row++)
+			{
+				for (size_t column = 0; column < 3; column++)
+				{
+					toReturn.myData[column][row] *= rhs;
+				}
+			}
+			return toReturn;
+		}
+
+		Matrix3x3<T> operator* (Matrix3x3<T> rhs)
+		{
+			Matrix3x3<T> toReturn = *this;
+			for (size_t row = 0; row < 3; row++)
+			{
+				for (size_t column = 0; column < 3; column++)
+				{
+					Vector3<T> matrix1Row = GetRow(row);
+					Vector3<T> matrix2Column = rhs.GetColumn(column);
+
+					toReturn.myData[column][row] = matrix1Row.Dot(matrix2Column);
+				}
+			}
+			return toReturn;
+		}
+		Matrix3x3<T>& operator*= (const Matrix3x3<T> rhs)
+		{
+
+			Matrix3x3<T> toReturn = *this;
+			for (size_t row = 0; row < 3; row++)
+			{
+				for (size_t column = 0; column < 3; column++)
+				{
+					Vector3<T> matrix1Row = GetRow(row);
+					Vector3<T> matrix2Column = rhs.GetColumn(column);
+
+					toReturn.myData[column][row] = matrix1Row.Dot(matrix2Column);
+				}
+			}
+			return toReturn;
+		}
+
+
+		T& operator()(const int aColumn, const int aRow)
+		{
+			return myData[aColumn][aRow];
+		}
+		const T& operator()(const int aColumn, const int aRow) const
+		{
+			return myData[aColumn][aRow];
+		}
+
+		Vector3<T> GetRow(size_t aRow) const
+		{
+			return Vector3<T>(myData[0][aRow], myData[1][aRow], myData[2][aRow]);
+		}
+		Vector3<T> GetColumn(size_t aColumn) const
+		{
+			return Vector3<T>(myData[aColumn][0], myData[aColumn][1], myData[aColumn][2]);
 		}
 
 	private:
