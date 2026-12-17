@@ -1,7 +1,7 @@
 #pragma once
 #include <cassert>
 
-namespace Utils
+namespace CommonUtilities
 {
 	template <typename T>
 	T Min(T aFirst, T aSecond) { return aFirst > aSecond ? aSecond : aFirst; }

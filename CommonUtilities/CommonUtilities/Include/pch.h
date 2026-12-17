@@ -7,7 +7,7 @@
 #ifndef PCH_H
 #define PCH_H
 
-#include "TemplateUtilities.h"
+#include "UtilityFunctions.h"
 #include "FixedVector.h"
 #include "Timer.h"
 #include "Vector.h"

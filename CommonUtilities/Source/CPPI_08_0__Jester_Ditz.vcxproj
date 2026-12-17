@@ -163,6 +163,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="..\Include\FixedVector.h" />
+    <ClInclude Include="..\Include\Input.h" />
+    <ClInclude Include="..\Include\Line.h" />
+    <ClInclude Include="..\Include\pch.h" />
+    <ClInclude Include="..\Include\Plane.h" />
+    <ClInclude Include="..\Include\UtilityFunctions.h" />
     <ClInclude Include="..\Include\Timer.h" />
     <ClInclude Include="..\Include\Vector.h" />
     <ClInclude Include="..\Include\Vector2.h" />
@@ -170,6 +175,8 @@
     <ClInclude Include="..\Include\Vector4.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="..\Include\pch.cpp" />
+    <ClCompile Include="Input.cpp" />
     <ClCompile Include="pch.cpp" />
     <ClCompile Include="Timer.cpp" />
   </ItemGroup>

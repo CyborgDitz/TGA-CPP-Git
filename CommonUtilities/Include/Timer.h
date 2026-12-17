@@ -2,8 +2,7 @@
 
 #include <cstdint>
 #include <chrono>
-#include <ctime>
-#include <ratio>
+
 namespace CommonUtilities
 {
 	class Timer
@@ -17,15 +16,10 @@ namespace CommonUtilities
 		double GetTotalTime() const;
 		int GetFixedRateTickDeltaCount() const;
 		uint64_t GetFixedRateTickCount() const;
-
-		private:
-			const std::chrono::high_resolution_clock myClockTime;
-	
-			const std::chrono::high_resolution_clock::time_point myTimeNow;
-			 std::chrono::high_resolution_clock::time_point myDeltaTime;
-			
-		
-			float myFixedTickTime;
+	private:
+		const std::chrono::high_resolution_clock myClock;
+		const std::chrono::high_resolution_clock::time_point myStartPoint;
+		std::chrono::high_resolution_clock::time_point myDeltaPoint;
+		const float myTickRate;
 	};
-	// std chrono clock Returns the current time_point in the frame of the high_resolution_clock.
 }

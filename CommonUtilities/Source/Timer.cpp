@@ -1,47 +1,28 @@
+
 #include "Timer.h"
 
-///IDE Configs
-//find h files
-// set library folders to use
-// use h files only when selected
-// find dlls
-
-CommonUtilities::Timer::Timer(float aFixedTickTime) : myClockTime(std::chrono::high_resolution_clock())
+namespace CommonUtilities
 {
+	Timer::Timer(float aFixedTickTime) : myTickRate(aFixedTickTime), myClock(std::chrono::high_resolution_clock()), myStartPoint(myClock.now()) {}
 
-	myFixedTickTime = aFixedTickTime;
+	void Timer::Update()
+	{
+		myDeltaPoint = myClock.now();
+	}
+	float Timer::GetDeltaTime() const
+	{
+		return std::chrono::duration<float>(myClock.now() - myDeltaPoint).count();
+	}
+	double Timer::GetTotalTime() const
+	{
+		return std::chrono::duration<double>(myClock.now() - myStartPoint).count();
+	}
+	int Timer::GetFixedRateTickDeltaCount() const
+	{
+		return static_cast<int>(GetDeltaTime() / myTickRate);
+	}
+	uint64_t Timer::GetFixedRateTickCount() const
+	{
+		return static_cast<uint64_t>(GetTotalTime() / myTickRate);
+	}
 }
-
-void CommonUtilities::Timer::Update()
-{
-	myDeltaTime = myClockTime.now();
-}
-
-float CommonUtilities::Timer::GetDeltaTime() const
-{
-	//time/frames
-	//  use GetTotalTime() last frame, and this frame and minus delta time
-	return std::chrono::duration<float>(myClockTime.now() - myDeltaTime).count();
-
-}
-
-double CommonUtilities::Timer::GetTotalTime() const
-{
-
-	return std::chrono::duration<double>(myClockTime.now() - myTimeNow).count();
-}
-
-int CommonUtilities::Timer::GetFixedRateTickDeltaCount() const
-{
-
-	return static_cast<int>(GetDeltaTime() - myFixedTickTime);
-
-}
-
-uint64_t CommonUtilities::Timer::GetFixedRateTickCount() const
-{
-	return static_cast<uint64_t>(GetTotalTime() - myFixedTickTime);
-
-}
-
-
